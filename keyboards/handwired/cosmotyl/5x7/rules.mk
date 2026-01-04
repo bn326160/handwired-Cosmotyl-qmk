@@ -1,0 +1,14 @@
+# Build Options
+#   change yes to no to disable
+
+AUDIO_SUPPORTED = no
+RGB_MATRIX_SUPPORTED = no
+RGBLIGHT_SUPPORTED = no
+BOOTMAGIC_ENABLE = yes
+EXTRAKEY_ENABLE = yes
+SPLIT_KEYBOARD = yes
+SERIAL_DRIVER = vendor
+SPLIT_USB_DETECT = yes
+VIA_ENABLE = yes
+CONSOLE_ENABLE=yes
+TAP_DANCE_ENABLE = yes

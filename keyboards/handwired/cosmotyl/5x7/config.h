@@ -1,0 +1,16 @@
+#pragma once
+
+/* Keyboard matrix assignments */
+#define MATRIX_ROW_PINS { GP2, GP4, GP6, GP8, GP10, GP12 }
+#define MATRIX_COL_PINS { GP3, GP5, GP7, GP9, GP11, GP13, GP14 }
+#define MATRIX_ROW_PINS_RIGHT { GP2, GP5, GP7, GP8, GP10, GP13 }
+#define MATRIX_COL_PINS_RIGHT { GP3, GP4, GP6, GP9, GP11, GP12, GP14 }
+
+/* Reset */
+#define RP2040_BOOTLOADER_DOUBLE_TAP_RESET
+#define RP2040_BOOTLOADER_DOUBLE_TAP_RESET_LED GP17
+// This LED blinks when entering bootloader
+
+#define SOFT_SERIAL_PIN GP0
+#define PAL_USE_CALLBACKS TRUE
+#define PAL_USE_WAIT_FOR_LINE TRUE
